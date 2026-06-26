@@ -11,7 +11,7 @@ BS Information Technology student (7th sem) at IIUI, Islamabad — building acro
 
 **Languages:** Python · C++ · JavaScript · PHP · HTML/CSS  
 **Full Stack:** MongoDB · Express · React · Node.js · REST APIs  
-**Cybersecurity:** Network Security · Threat Identification · Cisco Packet Tracer  
+**Cybersecurity:** Network Security · Threat Identification 
 **Networking:** Subnetting · ACLs · EIGRP · STP · VTP · PPP  
 **Databases:** MySQL · Oracle · SQL  
 **Tools:** Git · GitHub · VS Code · Linux (basics)
