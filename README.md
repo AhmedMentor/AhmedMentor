@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ahmed Asif 👋
 
-<!--
-**AhmedMentor/AhmedMentor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS Information Technology student (7th sem) at IIUI, Islamabad — building across the full stack while exploring cybersecurity and networking.
 
-Here are some ideas to get you started:
+-  Currently learning MERN stack (Full Stack Web Dev @ NASTP)
+-  Google Cybersecurity Professional Certificate holder
+-  Self-studied CCNA-level networking (Routing, Switching, Auth Protocols)
+-  Operations Lead @ MLSC IIUI | Marketing Lead @ CS Society Islamabad
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+**Languages:** Python · C++ · JavaScript · PHP · HTML/CSS  
+**Full Stack:** MongoDB · Express · React · Node.js · REST APIs  
+**Cybersecurity:** Network Security · Threat Identification · Cisco Packet Tracer  
+**Networking:** Subnetting · ACLs · EIGRP · STP · VTP · PPP  
+**Databases:** MySQL · Oracle · SQL  
+**Tools:** Git · GitHub · VS Code · Linux (basics)
+
+## Projects
+
+- **Voice Assistant** — Python + CustomTkinter desktop app with speech recognition & TTS
+- **Banking System** — Multi-module C++ app with full OOP, validation & error handling
+- **Role-Based Auth System** — MERN + JWT with three-tier access control
